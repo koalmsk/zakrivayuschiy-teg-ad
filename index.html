@@ -3,6 +3,9 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="./images/favicon.ico" sizes="32x32" />
+    <link rel="icon" href="./svg/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./images/touch-icon.png" />
     <title>Закрывающий тег</title>
     <link rel="stylesheet" href="./fonts/fonts.css" />
     <link rel="stylesheet" href="./styles/variables.css" />
@@ -11,8 +14,295 @@
     <link rel="stylesheet" href="./styles/animations.css" />
   </head>
   <body class="page">
-    <header class="header"></header>
-    <main></main>
+    <header class="header frame">
+      <p class="logo" aria-hidden="true">&lt;/HTML&gt;</p>
+      <h1 class="page-title">Закрывающий тег</h1>
+    </header>
+    <main class="feed frame">
+      <article class="card">
+        <h2 class="card-title">Фритрек и нулевой спринт: Подготовка к работе</h2>
+        <div class="picture">
+          <img class="illustration workspace" src="./images/workspace.jpg" alt="Ноутбук на деревянном столе" />
+          <span class="label">Старт</span>
+        </div>
+        <div class="card-content">
+          <p>
+            Это было самое начало пути. На этом этапе важно было проникнуться основами и
+            настроиться на учёбу. И, возможно, подумать, как новые знания могут повлиять на ваше
+            будущее.
+          </p>
+          <p>
+            Первым делом я поменял текст в заголовке и обновил вкладку. Оказалось, от редактора
+            до результата — одно нажатие.
+          </p>
+          <div class="actions">
+            <button type="button" class="card__icon-button" aria-label="Нравится">
+              <svg class="like-icon" viewBox="0 0 39 36" width="39" height="36" aria-hidden="true">
+                <g class="heart">
+                  <path class="contour" fill-rule="evenodd" d="M3 9h3V6h9v3h3v3h3V9h3V6h9v3h3v12h-3v3h-3v3h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9v-3H6v-3H3z M6 9v12h3v3h3v3h3v3h3v3h3v-3h3v-3h3v-3h3v-3h3V9h-9v3h-3v3h-3v-3h-3V9z"/>
+                  <path class="main-body" fill="transparent" fill-rule="evenodd" d="M6 9h9v3h3v3h3v-3h3V9h9v12h-3v3h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9v-3H6z M12 15v6h3v3h3v3h3v-3h3v-3h3v-6h-3v3h-9v-3z"/>
+                  <path class="core" fill="transparent" d="M12 15h3v3h9v-3h3v6h-3v3h-3v3h-3v-3h-3v-3h-3z"/>
+                </g>
+                <path class="sparks" d="M0 3h3v3H0zm18-3h3v6h-3zm18 3h3v3h-3zM0 27h3v3H0zm36 0h3v3h-3z"/>
+              </svg>
+            </button>
+            <button type="button" class="button card__like-button">
+              <span class="button__text">Like</span>
+            </button>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <h2 class="card-title">1 спринт: Я — чистый лист</h2>
+        <div class="picture">
+          <img class="illustration book" src="./images/book.jpg" alt="Раскрытая книга крупным планом" loading="lazy" />
+          <span class="label">С чего начать</span>
+        </div>
+        <div class="card-content">
+          <p>
+            На первых этапах мы работали со страхами и сомнениями, которые часто испытывают
+            новички. Один из них — страх перед чистым листом. Это, конечно же, намного сложнее,
+            чем боязнь куска бумаги. Часто за этим ощущением скрываются более глубокие вопросы:
+            с чего начать? а вдруг будет слишком сложно? что, если я не справлюсь?
+          </p>
+          <p>
+            Мне помогло выписать на бумаге заголовки страницы. Когда появился порядок, написать
+            первые теги стало проще.
+          </p>
+          <div class="actions">
+            <button type="button" class="card__icon-button" aria-label="Нравится">
+              <svg class="like-icon" viewBox="0 0 39 36" width="39" height="36" aria-hidden="true">
+                <g class="heart">
+                  <path class="contour" fill-rule="evenodd" d="M3 9h3V6h9v3h3v3h3V9h3V6h9v3h3v12h-3v3h-3v3h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9v-3H6v-3H3z M6 9v12h3v3h3v3h3v3h3v3h3v-3h3v-3h3v-3h3v-3h3V9h-9v3h-3v3h-3v-3h-3V9z"/>
+                  <path class="main-body" fill="transparent" fill-rule="evenodd" d="M6 9h9v3h3v3h3v-3h3V9h9v12h-3v3h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9v-3H6z M12 15v6h3v3h3v3h3v-3h3v-3h3v-6h-3v3h-9v-3z"/>
+                  <path class="core" fill="transparent" d="M12 15h3v3h9v-3h3v6h-3v3h-3v3h-3v-3h-3v-3h-3z"/>
+                </g>
+                <path class="sparks" d="M0 3h3v3H0zm18-3h3v6h-3zm18 3h3v3h-3zM0 27h3v3H0zm36 0h3v3h-3z"/>
+              </svg>
+            </button>
+            <button type="button" class="button card__like-button">
+              <span class="button__text">Like</span>
+            </button>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <h2 class="card-title">1 спринт: А если не получится?</h2>
+        <div class="picture">
+          <img class="illustration crossing" src="./images/crossing.jpg" alt="Человек переходит дорогу" loading="lazy" />
+          <span class="label">Первый шаг</span>
+        </div>
+        <div class="card-content">
+          <p>
+            Первый проект — позади! Но это всё ещё самое начало пути. Радость могла быстро
+            померкнуть и смениться ожиданием провала. Или вы, наоборот, могли вдохновиться
+            успехами и поверить в себя.
+          </p>
+          <p>
+            Я начал с одного блока и открыл его в браузере. До конца было далеко, зато уже было
+            что проверять.
+          </p>
+          <div class="actions">
+            <button type="button" class="card__icon-button" aria-label="Нравится">
+              <svg class="like-icon" viewBox="0 0 39 36" width="39" height="36" aria-hidden="true">
+                <g class="heart">
+                  <path class="contour" fill-rule="evenodd" d="M3 9h3V6h9v3h3v3h3V9h3V6h9v3h3v12h-3v3h-3v3h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9v-3H6v-3H3z M6 9v12h3v3h3v3h3v3h3v3h3v-3h3v-3h3v-3h3v-3h3V9h-9v3h-3v3h-3v-3h-3V9z"/>
+                  <path class="main-body" fill="transparent" fill-rule="evenodd" d="M6 9h9v3h3v3h3v-3h3V9h9v12h-3v3h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9v-3H6z M12 15v6h3v3h3v3h3v-3h3v-3h3v-6h-3v3h-9v-3z"/>
+                  <path class="core" fill="transparent" d="M12 15h3v3h9v-3h3v6h-3v3h-3v3h-3v-3h-3v-3h-3z"/>
+                </g>
+                <path class="sparks" d="M0 3h3v3H0zm18-3h3v6h-3zm18 3h3v3h-3zM0 27h3v3H0zm36 0h3v3h-3z"/>
+              </svg>
+            </button>
+            <button type="button" class="button card__like-button">
+              <span class="button__text">Like</span>
+            </button>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <h2 class="card-title">2 спринт: Погоня за идеалом</h2>
+        <div class="picture">
+          <img class="illustration laptop" src="./images/laptop.jpg" alt="Рабочее место с ноутбуком у светлой стены" loading="lazy" />
+          <span class="label">Точность</span>
+        </div>
+        <div class="card-content">
+          <p>
+            На этом этапе вы уже достаточно разбирались в основах вёрстки, чтобы понять, как
+            много ещё впереди. Вы могли попытаться погнаться за идеалом и понять, что он
+            недостижим. А, может, вы вовсе и не подвержены перфекционизму и вместо того, чтобы
+            сделать идеально, старались просто сделать.
+          </p>
+          <p>
+            Дольше всего я двигал заголовок. В итоге убрал лишний отступ у абзаца ниже, и сразу
+            совпали оба блока.
+          </p>
+          <div class="actions">
+            <button type="button" class="card__icon-button" aria-label="Нравится">
+              <svg class="like-icon" viewBox="0 0 39 36" width="39" height="36" aria-hidden="true">
+                <g class="heart">
+                  <path class="contour" fill-rule="evenodd" d="M3 9h3V6h9v3h3v3h3V9h3V6h9v3h3v12h-3v3h-3v3h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9v-3H6v-3H3z M6 9v12h3v3h3v3h3v3h3v3h3v-3h3v-3h3v-3h3v-3h3V9h-9v3h-3v3h-3v-3h-3V9z"/>
+                  <path class="main-body" fill="transparent" fill-rule="evenodd" d="M6 9h9v3h3v3h3v-3h3V9h9v12h-3v3h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9v-3H6z M12 15v6h3v3h3v3h3v-3h3v-3h3v-6h-3v3h-9v-3z"/>
+                  <path class="core" fill="transparent" d="M12 15h3v3h9v-3h3v6h-3v3h-3v3h-3v-3h-3v-3h-3z"/>
+                </g>
+                <path class="sparks" d="M0 3h3v3H0zm18-3h3v6h-3zm18 3h3v3h-3zM0 27h3v3H0zm36 0h3v3h-3z"/>
+              </svg>
+            </button>
+            <button type="button" class="button card__like-button">
+              <span class="button__text">Like</span>
+            </button>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <h2 class="card-title">2 спринт: О тех, кто рядом</h2>
+        <div class="picture">
+          <img class="illustration valley" src="./images/valley.jpg" alt="Река между лесистыми склонами" loading="lazy" />
+          <span class="label">Поддержка</span>
+        </div>
+        <div class="card-content">
+          <p>
+            Всё это время вы были не одиноки (хотя, возможно, иногда и чувствовали, что одни
+            против целого мира). Вас окружали одногруппники, команда сопровождения и просто
+            близкие люди, которым можно пожаловаться, если очередной макет просто так не
+            поддавался. Осваивать что-то новое легче, когда рядом есть единомышленники, не
+            правда ли?
+          </p>
+          <p>
+            Пока формулировал вопрос про сетку, заметил, что назначил grid самому элементу
+            вместо родителя. Оставил этот пример в заметках.
+          </p>
+          <div class="actions">
+            <button type="button" class="card__icon-button" aria-label="Нравится">
+              <svg class="like-icon" viewBox="0 0 39 36" width="39" height="36" aria-hidden="true">
+                <g class="heart">
+                  <path class="contour" fill-rule="evenodd" d="M3 9h3V6h9v3h3v3h3V9h3V6h9v3h3v12h-3v3h-3v3h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9v-3H6v-3H3z M6 9v12h3v3h3v3h3v3h3v3h3v-3h3v-3h3v-3h3v-3h3V9h-9v3h-3v3h-3v-3h-3V9z"/>
+                  <path class="main-body" fill="transparent" fill-rule="evenodd" d="M6 9h9v3h3v3h3v-3h3V9h9v12h-3v3h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9v-3H6z M12 15v6h3v3h3v3h3v-3h3v-3h3v-6h-3v3h-9v-3z"/>
+                  <path class="core" fill="transparent" d="M12 15h3v3h9v-3h3v6h-3v3h-3v3h-3v-3h-3v-3h-3z"/>
+                </g>
+                <path class="sparks" d="M0 3h3v3H0zm18-3h3v6h-3zm18 3h3v3h-3zM0 27h3v3H0zm36 0h3v3h-3z"/>
+              </svg>
+            </button>
+            <button type="button" class="button card__like-button">
+              <span class="button__text">Like</span>
+            </button>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <h2 class="card-title">3 спринт: Обходные стратегии</h2>
+        <div class="picture">
+          <img class="illustration mountains" src="./images/mountains.jpg" alt="Заснеженные горные хребты" loading="lazy" />
+          <span class="label">В обход</span>
+        </div>
+        <div class="card-content">
+          <p>
+            На этом курсе вы постоянно решали разные задачи. В какой-то момент вам могло
+            показаться, что решения просто иссякли. Значит, пришло время посмотреть на задачу
+            под другим углом.
+          </p>
+          <p>
+            Я убрал фиксированную высоту карточки и добавил длинный абзац. Карточка выросла сама
+            — как раз этого я и добивался.
+          </p>
+          <div class="actions">
+            <button type="button" class="card__icon-button" aria-label="Нравится">
+              <svg class="like-icon" viewBox="0 0 39 36" width="39" height="36" aria-hidden="true">
+                <g class="heart">
+                  <path class="contour" fill-rule="evenodd" d="M3 9h3V6h9v3h3v3h3V9h3V6h9v3h3v12h-3v3h-3v3h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9v-3H6v-3H3z M6 9v12h3v3h3v3h3v3h3v3h3v-3h3v-3h3v-3h3v-3h3V9h-9v3h-3v3h-3v-3h-3V9z"/>
+                  <path class="main-body" fill="transparent" fill-rule="evenodd" d="M6 9h9v3h3v3h3v-3h3V9h9v12h-3v3h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9v-3H6z M12 15v6h3v3h3v3h3v-3h3v-3h3v-6h-3v3h-9v-3z"/>
+                  <path class="core" fill="transparent" d="M12 15h3v3h9v-3h3v6h-3v3h-3v3h-3v-3h-3v-3h-3z"/>
+                </g>
+                <path class="sparks" d="M0 3h3v3H0zm18-3h3v6h-3zm18 3h3v3h-3zM0 27h3v3H0zm36 0h3v3h-3z"/>
+              </svg>
+            </button>
+            <button type="button" class="button card__like-button">
+              <span class="button__text">Like</span>
+            </button>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <h2 class="card-title">3 спринт: Когда опускаются руки</h2>
+        <div class="picture">
+          <img class="illustration mug" src="./images/mug.jpg" alt="Кружка на столе" loading="lazy" />
+          <span class="label">Пауза</span>
+        </div>
+        <div class="card-content">
+          <p>
+            Во время учёбы часто возникает чувство, когда не знаешь, за что хвататься. Вроде и
+            проектную пора сдавать, и задачи хочется порешать, и в теории получше разобраться, и
+            жизнь не забыть пожить. В такие моменты очень нужна концентрация. Вспомните, откуда
+            вы её черпали.
+          </p>
+          <p>
+            Закрыл лишние вкладки и оставил себе одну задачу: проверить страницу на телефоне.
+            Так нашёл кнопку, которая упиралась в край.
+          </p>
+          <div class="actions">
+            <button type="button" class="card__icon-button" aria-label="Нравится">
+              <svg class="like-icon" viewBox="0 0 39 36" width="39" height="36" aria-hidden="true">
+                <g class="heart">
+                  <path class="contour" fill-rule="evenodd" d="M3 9h3V6h9v3h3v3h3V9h3V6h9v3h3v12h-3v3h-3v3h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9v-3H6v-3H3z M6 9v12h3v3h3v3h3v3h3v3h3v-3h3v-3h3v-3h3v-3h3V9h-9v3h-3v3h-3v-3h-3V9z"/>
+                  <path class="main-body" fill="transparent" fill-rule="evenodd" d="M6 9h9v3h3v3h3v-3h3V9h9v12h-3v3h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9v-3H6z M12 15v6h3v3h3v3h3v-3h3v-3h3v-6h-3v3h-9v-3z"/>
+                  <path class="core" fill="transparent" d="M12 15h3v3h9v-3h3v6h-3v3h-3v3h-3v-3h-3v-3h-3z"/>
+                </g>
+                <path class="sparks" d="M0 3h3v3H0zm18-3h3v6h-3zm18 3h3v3h-3zM0 27h3v3H0zm36 0h3v3h-3z"/>
+              </svg>
+            </button>
+            <button type="button" class="button card__like-button">
+              <span class="button__text">Like</span>
+            </button>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <h2 class="card-title">«Сейчас я здесь»</h2>
+        <div class="picture">
+          <img class="illustration coast" src="./images/coast.jpg" alt="Море и дальние горы за каменистым берегом" loading="lazy" />
+          <span class="label">Дальше</span>
+        </div>
+        <div class="card-content">
+          <p>
+            Сейчас вы уже очень много знаете о вёрстке. Но это только начало. Во-первых, впереди
+            ещё много материала про «красотищу». Во-вторых, с окончанием курса учёба не
+            заканчивается. Вёрстка — это целый мир. И этот мир постоянно меняется. Познать его
+            полностью не получится, но это тот случай, когда важен сам процесс познания. Ведь
+            часто путь — и есть результат.
+          </p>
+          <p>
+            Раньше я смотрел на сайт и видел картинку. Теперь замечаю сетку, состояния кнопок и
+            то, куда попадает фокус после закрытия окна.
+          </p>
+          <div class="actions">
+            <button type="button" class="card__icon-button" aria-label="Нравится">
+              <svg class="like-icon" viewBox="0 0 39 36" width="39" height="36" aria-hidden="true">
+                <g class="heart">
+                  <path class="contour" fill-rule="evenodd" d="M3 9h3V6h9v3h3v3h3V9h3V6h9v3h3v12h-3v3h-3v3h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9v-3H6v-3H3z M6 9v12h3v3h3v3h3v3h3v3h3v-3h3v-3h3v-3h3v-3h3V9h-9v3h-3v3h-3v-3h-3V9z"/>
+                  <path class="main-body" fill="transparent" fill-rule="evenodd" d="M6 9h9v3h3v3h3v-3h3V9h9v12h-3v3h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9v-3H6z M12 15v6h3v3h3v3h3v-3h3v-3h3v-6h-3v3h-9v-3z"/>
+                  <path class="core" fill="transparent" d="M12 15h3v3h9v-3h3v6h-3v3h-3v3h-3v-3h-3v-3h-3z"/>
+                </g>
+                <path class="sparks" d="M0 3h3v3H0zm18-3h3v6h-3zm18 3h3v3h-3zM0 27h3v3H0zm36 0h3v3h-3z"/>
+              </svg>
+            </button>
+            <button type="button" class="button card__like-button">
+              <span class="button__text">Like</span>
+            </button>
+          </div>
+        </div>
+      </article>
+      <button type="button" class="button save-button">
+        <svg class="disk" aria-hidden="true"><use href="./svg/diskette.svg#diskette"/></svg>
+        <span class="button__text">Сохранить на память</span>
+      </button>
+    </main>
+    <dialog class="dialog" aria-labelledby="dialog-title">
+      <svg class="disk" aria-hidden="true"><use href="./svg/diskette.svg#diskette"/></svg>
+      <p id="dialog-title">Вставьте дискету, чтобы продолжить</p>
+      <form method="dialog">
+        <button class="button close-button" autofocus><span class="button__text">ОК</span></button>
+      </form>
+    </dialog>
     <script src="./scripts/like.js"></script>
+    <script src="./scripts/dialog.js"></script>
   </body>
 </html>

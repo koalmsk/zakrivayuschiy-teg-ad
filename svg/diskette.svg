@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+      <symbol id="diskette" viewBox="0 0 16 16">
+        <path fill="currentColor" fill-rule="evenodd" d="M0 0h14l2 2v14H0z M3 1v5h8V1z M2 9v6h12V9z"/>
+        <path fill="currentColor" d="M8 2h1v5H8z"/>
+      </symbol>
+    </svg>
